@@ -2,4 +2,4 @@ might be afk, feel free to whisper! :3
 
 C + H 👍👍👍
 
-<img src="https://assets.pinterest.com/ext/embed.html?id=353814114453052568" width="300" />
+<img src="https://i.pinimg.com/736x/2e/0c/fb/2e0cfb264cb8816638fddfc70af03acb.jpg" width="300" />
